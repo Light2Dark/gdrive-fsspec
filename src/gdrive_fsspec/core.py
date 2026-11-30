@@ -116,7 +116,7 @@ class GoogleDriveFileSystem(AbstractFileSystem):
     root_marker = ""
 
     if TYPE_CHECKING:
-        # pyrefly: ignore [bad-override-mutable-attribute]  # fsspec DirCache is untyped
+        # pyrefly: ignore [bad-override]  # fsspec DirCache is untyped
         dircache: MutableMapping[str, list[FileInfo]]
         _auth_method: AuthMethod | None
         _is_anonymous: bool
