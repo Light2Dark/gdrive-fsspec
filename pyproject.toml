@@ -40,7 +40,7 @@ dependencies = [
 dev = [
     "pre-commit>=4.7.0",
     "google-api-python-client-stubs>=1.40.0",
-    "pyrefly>=1.4.1",
+    "pyrefly>=1.5.0",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "pytest-xdist>=3.8.0",
@@ -54,6 +54,9 @@ Contributing = "https://github.com/marimo-team/gdrive-fsspec/blob/main/CONTRIBUT
 
 [tool.setuptools_scm]
 version_file = "src/gdrive_fsspec/_version.py"
+
+[tool.uv]
+required-version = ">=0.13.10"
 
 [tool.pytest.ini_options]
 addopts = """\

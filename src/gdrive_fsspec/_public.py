@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from collections.abc import Iterator, Mapping
+from collections.abc import Generator, Mapping
 from contextlib import contextmanager
 from dataclasses import dataclass
 from html.parser import HTMLParser
@@ -306,7 +306,7 @@ class PublicDriveClient:
         headers: dict[str, str] | None = None,
         *,
         resolved_url: str | None = None,
-    ) -> Iterator[requests.Response]:
+    ) -> Generator[requests.Response]:
         if resolved_url is not None:
             response = self._session.get(
                 resolved_url, headers=headers, stream=True, timeout=30
