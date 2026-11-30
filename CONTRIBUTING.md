@@ -4,13 +4,10 @@ Thanks for your interest in contributing! This guide covers local setup, running
 
 ## Prerequisites
 
-Install `uv>=0.13.10` and `pre-commit`:
+Install `uv` and `pre-commit`:
 
 - [`uv` install docs](https://docs.astral.sh/uv/getting-started/installation/)
 - [`pre-commit` install docs](https://pre-commit.com/#install)
-
-uv 0.13.10 fixes an [archive-validation vulnerability](https://github.com/astral-sh/uv/security/advisories/GHSA-vjvj-3m3f-fgmm).
-Upgrade older installations before running the commands below.
 
 ## Setup
 
